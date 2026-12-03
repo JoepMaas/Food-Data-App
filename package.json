@@ -1,0 +1,23 @@
+{
+  "name": "food-data-app",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/JoepMaas/Food-Data-App#readme",
+  "bugs": {
+    "url": "https://github.com/JoepMaas/Food-Data-App/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoepMaas/Food-Data-App.git"
+  },
+  "license": "ISC",
+  "author": "joep",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
